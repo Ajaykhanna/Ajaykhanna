@@ -27,7 +27,7 @@
    <u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Jeremy R. Rouxel, Niranjan Govind, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak, 2025
    > Site-specific X-ray spectroscopy to deconstruct molecular chirality, establishing a new framework for engineering chiroptical signals to design functional molecular machines.
 
-2. **[Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods](https://doi.org/10.1063/5.0217080)** ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-2-brightgreen?style=round-square)\
+2. **[Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods](https://doi.org/10.1063/5.0217080)** ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-3-brightgreen?style=round-square)\
    <u>**Ajay Khanna**</u>, Sapana V. Shedge, Tim J. Zuehlsdorff, Christine M. Isborn, *Journal of Chemical Physics* (2024)
    > Novel computational approach for accurate prediction of absorption and fluorescence spectra in solution, advancing spectroscopic analysis techniques.
 
@@ -37,7 +37,7 @@
 
 4. **[Explicit Environmental and Vibronic Effects in Simulations of Linear and Nonlinear Optical Spectroscopy](https://pubs.aip.org/aip/jcp/article/154/8/084116/1062868/Explicit-environmental-and-vibronic-effects-in)**
    Sapana V. Shedge, Tim J. Zuehlsdorff, <u>**Ajay Khanna**</u>, Stacey Conley, Christine M. Isborn, *Journal of Chemical Physics* (2021)
-   ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-14-brightgreen?style=round-square)
+   ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-15-brightgreen?style=round-square)
    > Comprehensive exploration of environmental and vibronic effects in optical spectroscopy simulations, enhancing accuracy in molecular property predictions.
 
 5. **Resonance Energy Transfer Processes in Explicit Solvent Environment: Going Beyond Traditional FRET** ![Ongoing](https://img.shields.io/badge/-Ongoing-193E4C?style=round-square)\
