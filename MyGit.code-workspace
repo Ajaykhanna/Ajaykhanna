@@ -10,6 +10,14 @@
 		{
 			"name": "Image_Converter-1",
 			"path": "../Image_Converter-1"
+		},
+		{
+			"name": "DOI2BibTex",
+			"path": "../DOI2BibTex"
+		},
+		{
+			"name": "bashing",
+			"path": "../bashing"
 		}
 	],
 	"settings": {
