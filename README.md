@@ -1,6 +1,4 @@
 ![Header Image](github-header-image.png)
-  📩 [Email](mailto:akhanna2@ucmerced.edu) | 📝 [LinkedIn](https://www.linkedin.com/in/ajay-khanna/) | 🌐 [Portfolio](https://ajaykhanna.github.io//) | [Twitter](https://twitter.com/Samdig)
-
 ## 🌟 About Me
 
 👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
