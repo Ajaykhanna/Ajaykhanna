@@ -247,5 +247,3 @@ End-to-end pipeline for **uncertainty-aware nonadiabatic molecular dynamics** us
 [![GitHub followers](https://img.shields.io/github/followers/Ajaykhanna?style=for-the-badge&logo=github)](https://github.com/Ajaykhanna)
 
 *Last updated: April 2026*
-
-![](https://komarev.com/ghpvc/?username=Ajaykhanna&style=for-the-badge)
