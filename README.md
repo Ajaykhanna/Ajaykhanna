@@ -3,7 +3,7 @@
 
 ## 🌟 About Me
 
-👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)**🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
+👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
 
 My research focuses on building AI surrogates that make quantum chemistry simulations tractable at scale — replacing expensive ab initio calculations with uncertainty-aware ML models for ground and excited-state dynamics.
 
