@@ -10,7 +10,7 @@ My research focuses on building AI surrogates that make quantum chemistry simula
 **What I work on:**
 
 - 🤖 **MLIPs & Active Learning** — HIP-NN / HIPPYNN architectures with uncertainty quantification for automated nonadiabatic AI-MD
-- ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES across S0–S3, phase tracking for nonadiabatic coherence
+- ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES, phase tracking for nonadiabatic coherence
 - 🔬 **Hybrid QM/MM** — Absorption and fluorescence spectroscopy in explicit solvent environments; ensemble Franck-Condon methods
 - 💊 **Drug Discovery** — Protein-ligand binding free energy pipelines, BTK/KRAS-G12C inhibitor modeling (Frontier Medicines)🔬🎛️
 - 📐 **Ab Initio Materials Design** — Excitonic coupling in π-stacked aggregates; energy transfer via Marcus, Förster, and Redfield theories
