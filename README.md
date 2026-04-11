@@ -46,7 +46,7 @@ Building next-generation **AI surrogates and machine learning interatomic potent
 - 🤖 **Uncertainty-Aware MLIPs:** Active learning pipelines built on **HIP-NN / HIPPYNN / GNN architectures** for automated ground, adiabatic, and nonadiabatic AI-MD with out-of-distribution detection
 - ⚡ **Surrogate Models for Multi-State Dynamics:** ML surrogates for excited-state PES using **trajectory surface hopping (FSSH)** with rigorous phase tracking across S0–S3 states
 - 🧪 **Excitonic Coupling in PDI Aggregates:** Quantitative structure-property relationships in **perylene diimide (PDI) trimers** — covalent tethering controls electronic coupling for organic electronics. Published in ***Nano Letters*** (Top 10%, 2026)
-- 🌀 **X-ray Circular Dichroism:** Mechanistic framework for chiroptical signal design in azobenzene derivatives. ***JPCA Letters*** (Cover Article, Top 15%, 2025)
+- 🌀 **X-ray Circular Dichroism:** Mechanistic framework for chiroptical signal design in azobenzene derivatives. ***JPCL Letters*** (Cover Article, Top 15%, 2025)
 - 🎙️ **MLCM-26:** Co-organizing [Machine Learning in Chemical & Materials Sciences 2026](https://mlcm-26.github.io) — Santa Fe, NM · May 18–21 · $50K+ raised · 40 speakers · 100 participants
 
 `HIP-NN` `HIPPYNN` `PyTorch` `NEXMD` `CUDA` `Ray` `FSSH` `GNNs` `Active Learning` `SLURM`
