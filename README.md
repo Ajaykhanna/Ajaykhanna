@@ -1,12 +1,14 @@
 ![Header Image](github-header-image.png)
+
 ## 🌟 About Me
 
 👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
 
 My research focuses on building AI surrogates that make quantum chemistry simulations tractable at scale — replacing expensive ab initio calculations with uncertainty-aware ML models for ground and excited-state dynamics. **What I work on:**
+
 - 🤖 **MLIPs & Active Learning** — HIP-NN / HIPPYNN architectures with uncertainty quantification for automated nonadiabatic AI-MD
 - ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES, phase tracking for nonadiabatic coherence
-- 🔬 **Hybrid QM/MM** — Absorption and fluorescence spectroscopy in explicit solvent environments; ensemble Franck-Condon methods
+- 🔬 **Hybrid QM/MM** — Absorption and fluorescence spectroscopy in explicit environments; ensemble FC methods
 - 💊 **Drug Discovery** — Protein-ligand binding free energy pipelines, BTK/KRAS-G12C inhibitor modeling (Frontier Medicines)🔬🎛️
 - 📐 **Ab Initio Materials Design** — Excitonic coupling in π-stacked aggregates; energy transfer via Marcus, Förster, and Redfield theories
 
