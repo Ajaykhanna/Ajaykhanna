@@ -5,10 +5,7 @@
 
 👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
 
-My research focuses on building AI surrogates that make quantum chemistry simulations tractable at scale — replacing expensive ab initio calculations with uncertainty-aware ML models for ground and excited-state dynamics.
-
-**What I work on:**
-
+My research focuses on building AI surrogates that make quantum chemistry simulations tractable at scale — replacing expensive ab initio calculations with uncertainty-aware ML models for ground and excited-state dynamics. **What I work on:**
 - 🤖 **MLIPs & Active Learning** — HIP-NN / HIPPYNN architectures with uncertainty quantification for automated nonadiabatic AI-MD
 - ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES, phase tracking for nonadiabatic coherence
 - 🔬 **Hybrid QM/MM** — Absorption and fluorescence spectroscopy in explicit solvent environments; ensemble Franck-Condon methods
@@ -159,12 +156,6 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 > **First** extension of ensemble Franck-Condon (E-FC) methods to fluorescence spectra; **first direct comparison** of all three E-FC variants across NBD, Nile Red, and 7MC in explicit QM/MM solvent. Key finding: Eopt-avgFTFC achieves gold-standard accuracy at 25% of the computational cost — recommended method for production spectral simulations.
 
 `QM/MM` `Franck-Condon` `Fluorescence` `Absorption Spectroscopy` `AIMD` `Vibronic Effects` `TeraChem`
-
----
-📚 For the complete publication list, visit
-[Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en) ·
-[ORCID](https://orcid.org/0000-0002-8313-1393) ·
-[ResearchGate](https://www.researchgate.net/profile/Ajay-Khanna-2)
 
 ## 🎓 Education
 
