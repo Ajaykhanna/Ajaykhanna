@@ -1,26 +1,27 @@
 {
-	"folders": [
-		{
-			"path": ".."
-		},
-		{
-			"name": "Machine_Learning_with_Chemistry",
-			"path": "../Machine_Learning_with_Chemistry"
-		},
-		{
-			"name": "Image_Converter-1",
-			"path": "../Image_Converter-1"
-		},
-		{
-			"name": "DOI2BibTex",
-			"path": "../DOI2BibTex"
-		},
-		{
-			"name": "bashing",
-			"path": "../bashing"
-		}
-	],
-	"settings": {
-		"liveServer.settings.multiRootWorkspaceName": "MyGit"
-	}
+  "folders": [
+    {
+      "path": "..",
+    },
+    {
+      "name": "Machine_Learning_with_Chemistry",
+      "path": "../Machine_Learning_with_Chemistry",
+    },
+    {
+      "name": "Image_Converter-1",
+      "path": "../Image_Converter-1",
+    },
+    {
+      "name": "DOI2BibTex",
+      "path": "../DOI2BibTex",
+    },
+    {
+      "name": "bashing",
+      "path": "../bashing",
+    },
+  ],
+  "settings": {
+    "liveServer.settings.multiRootWorkspaceName": "MyGit",
+    "specstory.cloudSync.enabled": "always",
+  },
 }

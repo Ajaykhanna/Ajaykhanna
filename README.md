@@ -3,67 +3,249 @@
 
 ## 🌟 About Me
 
-👋 Hi, there welcome to my GitHub! I'm a computational chemistry wizard 🧙‍♂️ obsessed with understanding molecules through data 📊! I perform quantum calculations 🤯 to see electrons dance, run molecular simulations 🔬 to watch molecules move, and build ML models 📈 to predict chemical properties. The computational pipelines I develop screens thousands of compounds 🎛️ and crunch big chemical data 📌 to discover new insights. I develop tools in Python and C++ 🛠️ to analyze all the things about molecules! My chemistry spells and algorithms transform raw data into molecular insights. Let’s harness the power of computation to advance medicines, materials and more! 🚀
+👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)**🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
 
-|:briefcase: Repository |:page_with_curl: Brief Summary | 🔧 Skills |
-|------------------------------------------|-----------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-|[Molecular Dynamics](https://github.com/Ajaykhanna/Molecular_Dynamics_101) (MD) 🚀| Dive deep into the world of Molecular Dynamics with everything MD. | Classical MD, Enhanced sampling MD, Ab Initio MD |
-|[Quantum Mechanics](https://github.com/Ajaykhanna/Quantum_Mechanics_101) (QM) :electron:| Explore the intricacies of Quantum Mechanics with methods like HF, DFT, and applications in spectroscopy. | HF, DFT, Torsional Analysis, Geometry Optimization, Spectroscopy: IR and UV-Visible, Solvent Chemistry, Charge Analysis |
-|[Drug Discovery](https://github.com/Ajaykhanna/drug_discovery) 💊| Delve into the innovative techniques behind drug discovery, from ligand docking to structure-based design. | Free Energy, Thermodynamics Integration, Ligand Docking, [Similarity Search: KRAS-G12C](https://github.com/Ajaykhanna/drug_discovery/blob/main/High_Throughput_Screening/custom_database_similarity_search.py), Structure-based Drug Design |
-|[Cheminformatics](https://github.com/Ajaykhanna/Cheminformatics) 🧬| Harness the power of tools like Rdkit and OEChem in the fascinating domain of Chemoinformatics. | Rdkit, CppTraj, OEChem, Open Babel |
-|[Machine Learning](https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry) 🤖| Embark on a machine learning journey tailored for chemistry with models like decision trees and GNNs. | Linear regression, Decision Trees, Random Forest, k-mean clustering [GNNs](https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry/tree/main/GNNs/generative_models_for_molecue_generation) |
-|[Programming](https://github.com/Ajaykhanna/PythonProjects) 💻| Computer programs and scripting tools tailored for scientific computations | Python, C++, Bash, Sed, Awk, and [CUDA](https://github.com/Ajaykhanna/cuda_with_coffee) |
-|[Data Analysis](https://github.com/Ajaykhanna/PythonProjects) 📊| Dive into data analytics for high throughput chemistry, mastering tools from Python datastack, MDTraj, Matplotlib, and Plotly for in-depth insights. | NumPy, Pandas, Scikit-learn, SciPy, Plotly, Matplotlib, MDTraj, Excel, and Vortex |
-|[MD & QM Software](https://github.com/Ajaykhanna/PythonProjects) 🧮| Get hands-on with popular software in molecular dynamics and quantum mechanics for high throughput research. | [Amber](https://github.com/Ajaykhanna/Amber-Organic-Solvent-Box), OpenMM, Gromacs, VMD, MOE, TeraChem, Gaussian, Qubekit, Psi4 |
-|[OS and HPCs](https://github.com/Ajaykhanna/PythonProjects) 🖥️| Master operating systems and high-performance computing tools like Docker and Google Colab for efficient workflows.| Linux, Windows, and Mac-OS, Docker, Singularity, Google Colab, and HPC |
+My research focuses on building AI surrogates that make quantum chemistry simulations tractable at scale — replacing expensive ab initio calculations with uncertainty-aware ML models for ground and excited-state dynamics.
+
+**What I work on:**
+
+- 🤖 **MLIPs & Active Learning** — HIP-NN / HIPPYNN architectures with uncertainty quantification for automated nonadiabatic AI-MD
+- ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES across S0–S3, phase tracking for nonadiabatic coherence
+- 🔬 **Hybrid QM/MM** — Absorption and fluorescence spectroscopy in explicit solvent environments; ensemble Franck-Condon methods
+- 💊 **Drug Discovery** — Protein-ligand binding free energy pipelines, BTK/KRAS-G12C inhibitor modeling (Frontier Medicines)🔬🎛️
+- 📐 **Ab Initio Materials Design** — Excitonic coupling in π-stacked aggregates; energy transfer via Marcus, Förster, and Redfield theories
+
+**Stack:** HIP-NN · GNN · PyTorch · NEXMD · CUDA · Ray · OpenMM · TeraChem · ORCA · AMBER · ASE · RDKit · SLURM
+
+📩 [Email](mailto:akhanna2@ucmerced.edu) | 💼 [LinkedIn](https://www.linkedin.com/in/ajay-khanna/) | 🌐 [Portfolio](https://ajaykhanna.github.io/) | 🐦 [Twitter](https://twitter.com/Samdig) | 📄 [Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en)
+
+## 🗂️ Research Repositories
+
+| 📁 Repository | 📋 What's Inside | 🔧 Key Tools & Methods |
+|---|---|---|
+| [Machine Learning Potentials](https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry) 🤖 | Graph neural networks (GNNs) and MLIPs for molecular property prediction, active learning pipelines, and uncertainty quantification | HIP-NN · HIPPYNN · PyTorch · GNNs · Active Learning · Uncertainty Quantification |
+| [Nonadiabatic Molecular Dynamics](https://github.com/Ajaykhanna/Molecular_Dynamics_101) ⚡ | Trajectory surface hopping (FSSH), multi-state excited-state dynamics, phase tracking across S0–S3 states | NEXMD · FSSH · Python · NumPy |
+| [Molecular Dynamics](https://github.com/Ajaykhanna/Molecular_Dynamics_101) 🔬 | Classical MD, ab initio MD (AIMD), and enhanced sampling methods for biomolecular and materials systems | AMBER · OpenMM · GROMACS · ASE |
+| [Quantum Chemistry & Spectroscopy](https://github.com/Ajaykhanna/Quantum_Mechanics_101) ⚛️ | QM/MM hybrid workflows, TDDFT, Franck-Condon spectroscopy, absorption and fluorescence spectra in explicit solvent | TeraChem · Gaussian · ORCA · CAM-B3LYP · TDDFT |
+| [Drug Discovery](https://github.com/Ajaykhanna/drug_discovery) 💊 | Protein-ligand binding free energy calculations, BTK/KRAS-G12C inhibitor screening, ligand docking and conformational sampling | OpenMM · MOE · RDKit · QM/MM · MM-PBSA |
+| [Cheminformatics](https://github.com/Ajaykhanna/Cheminformatics) 🧬 | Molecular fingerprinting, similarity search, SMILES processing, and chemical data pipelines | RDKit · OEChem · Open Babel · Pandas |
+| [ML for Chemistry](https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry) 📈 | Decision trees, random forests, GNNs, and generative models applied to chemical datasets | Scikit-learn · PyTorch · RDKit |
+| [GPU & HPC Computing](https://github.com/Ajaykhanna/cuda_with_coffee) 🖥️ | CUDA-accelerated scientific computing, SLURM automation, and HPC workflow optimization | CUDA · Python · Bash · SLURM |
+| [Data Analysis](https://github.com/Ajaykhanna/PythonProjects) 📊 | High-throughput chemical data analysis, molecular property visualization, and statistical benchmarking | NumPy · Pandas · Matplotlib · Plotly · MDTraj |
 
 ## 💼 Work Experience
 
-| 🏢 Company & Role | 🌐 Situation | 🎯 Task | 🛠️ Action | 🌟 Result |
-|-------------------|--------------|---------|-----------|----------|
-| **Los Alamos National Laboratory (LANL) Los Alamos, NM, USA** <br>*Postdoctoral Research Associate*  | Aiming to enhance X-ray technology and implement ML-NAMD for energy transfer processes. | Developing advanced methods for X-ray Circular Dichroism (XCD) and accelerating Non-Adiabatic Molecular Dynamics (NAMD) using Interatomic Machine Learning Potentials and Active Learning techniques. | Pending | Anticipatin advancements in X-ray technology and ML-NAMD ||
-| **Frontier Medicines South San Francisco, CA, USA**<br>*Intern, CADD* | Needed a streamlined process for SMILES to desolvation energy and ligand-binding free energy calculations for BTK inhibitors. | Develop Python programs and pipelines. | Created Python programs using AFEP/TI techniques and OpenMM; learned ligand-based docking in MOE. | Streamlined ligand-binding free energy calculations. |
-| **UC Merced Merced, CA, USA**<br>*Doctoral Researcher* | Gap in understanding environmental effects on molecular properties. | Develop computational methods to model experimental spectra. | Developed methods using AIMD, Collaborated on the Polariton project, performed MD and QM simulations and much more, coming soon | Full-stack UV-Visible Spectroscopy, Code development, hybrid QM/MM sampling methods,  Excitation Energy Transfer Processes|
+### 🔬 Postdoctoral Research Associate · Los Alamos National Laboratory (LANL)
 
-### 🌟 Featured Publications | [Google Scholar, Cite: 55](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en) | [RGScore: 70.5](https://www.researchgate.net/profile/Ajay-Khanna-2) | [ORCID: 0000-0002-8313-1393](https://orcid.org/0000-0002-8313-1393)
+📍 Los Alamos, NM · 📅 November 2024 – Present  · Advisor: Prof. Sergei Tretiak
 
-1. **[Covalent Control of Excitonic Interactions in Perylenediimide Trimers: A Computational Study](https://doi.org/10.1021/acs.nanolett.5c05802)** ![JPCL](https://img.shields.io/badge/-Nano.%20Lett.-4fbdd4?style=round-square) ![Citations](https://img.shields.io/badge/Citations-*-brightgreen?style=round-square)\
-   <u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Jeremy R. Rouxel, Niranjan Govind, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak, *Nano Letters*, Top **10%**, 2025
-   > Covalent tethering strategies control electronic coupling heterogeneity to achieve targeted photophysical properties essential for next-generation organic electronics.
+Building next-generation **AI surrogates and machine learning interatomic potentials (MLIPs)** to overcome computational bottlenecks in **nonadiabatic molecular dynamics** — enabling energy transfer simulations in large-scale molecular systems previously beyond the reach of quantum chemistry.
 
-2. **[Deconstructing Chirality: Probing Local and Non-local Effects in Azobenzene Derivatives with X-ray Circular Dichroism](https://doi.org/10.1021/acs.jpclett.5c02638)** ![JPCL](https://img.shields.io/badge/-J.%20Phys.%20Chem.%20Let.-41537b?style=round-square) ![Citations](https://img.shields.io/badge/Citations-1-brightgreen?style=round-square)\
-   <u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Jeremy R. Rouxel, Niranjan Govind, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak, *Journal of Physical Chemistry Letters, Top **15%**, On the **Journal Cover***, 2025
-   > Site-specific X-ray spectroscopy to deconstruct molecular chirality, establishing a new framework for engineering chiroptical signals to design functional molecular machines.
+**Key contributions:**
 
-3. **[Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods](https://doi.org/10.1063/5.0217080)** ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-7-brightgreen?style=round-square)\
-   <u>**Ajay Khanna**</u>, Sapana V. Shedge, Tim J. Zuehlsdorff, Christine M. Isborn, *Journal of Chemical Physics* (2024)
-   > Novel computational approach for accurate prediction of absorption and fluorescence spectra in solution, advancing spectroscopic analysis techniques.
+- 🤖 **Uncertainty-Aware MLIPs:** Active learning pipelines built on **HIP-NN / HIPPYNN / GNN architectures** for automated ground, adiabatic, and nonadiabatic AI-MD with out-of-distribution detection
+- ⚡ **Surrogate Models for Multi-State Dynamics:** ML surrogates for excited-state PES using **trajectory surface hopping (FSSH)** with rigorous phase tracking across S0–S3 states
+- 🧪 **Excitonic Coupling in PDI Aggregates:** Quantitative structure-property relationships in **perylene diimide (PDI) trimers** — covalent tethering controls electronic coupling for organic electronics. Published in ***Nano Letters*** (Top 10%, 2026)
+- 🌀 **X-ray Circular Dichroism:** Mechanistic framework for chiroptical signal design in azobenzene derivatives. ***JPCA Letters*** (Cover Article, Top 15%, 2025)
+- 🎙️ **MLCM-26:** Co-organizing [Machine Learning in Chemical & Materials Sciences 2026](https://mlcm-26.github.io) — Santa Fe, NM · May 18–21 · $50K+ raised · 40 speakers · 100 participants
 
-4. **[Molecular Polariton Electroabsorption](https://www.nature.com/articles/s41467-022-35589-4)** ![Nature Comm](https://img.shields.io/badge/-Nature%20Comm.-004D40?style=round-square) ![Citations](https://img.shields.io/badge/Citations-23-brightgreen?style=round-square)\
-   Chiao-Yu Cheng, Nina Krainova, Alyssa Brigeman, <u>**Ajay Khanna**</u>, Sapana Shedge, Christine Isborn, Joel Yuen-Zhou, Noel C. Giebink, *Nature Communication* (2022)
-   > Novel study on molecular polariton electroabsorption, opening new avenues in optoelectronics and quantum technology.
+`HIP-NN` `HIPPYNN` `PyTorch` `NEXMD` `CUDA` `Ray` `FSSH` `GNNs` `Active Learning` `SLURM`
 
-5. **[Explicit Environmental and Vibronic Effects in Simulations of Linear and Nonlinear Optical Spectroscopy](https://pubs.aip.org/aip/jcp/article/154/8/084116/1062868/Explicit-environmental-and-vibronic-effects-in)**
-   Sapana V. Shedge, Tim J. Zuehlsdorff, <u>**Ajay Khanna**</u>, Stacey Conley, Christine M. Isborn, *Journal of Chemical Physics* (2021)
-   ![JCP](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square) ![Citations](https://img.shields.io/badge/Citations-17-brightgreen?style=round-square)
-   > Comprehensive exploration of environmental and vibronic effects in optical spectroscopy simulations, enhancing accuracy in molecular property predictions.
+---
+
+### 🧪 Doctoral Researcher · University of California, Merced
+
+📍 Merced, CA · 📅 August 2018 – August 2024 · Advisor: Prof. Christine Isborn
+
+Engineered high-fidelity **QM/MM computational workflows** for simulating absorption and fluorescence spectra of chromophores in explicit solvent — solving the long-standing challenge of capturing both vibronic coupling and environmental broadening simultaneously.
+
+**Key contributions:**
+
+- 📊 **Ensemble Franck-Condon Spectroscopy:** First extension of E-FC methods to **fluorescence spectra**; first direct comparison of all three E-FC variants across NBD, Nile Red, and 7MC in explicit QM/MM solvent. Demonstrated Eopt-avgFTFC achieves gold-standard accuracy at **25% of computational cost**. Published in ***J. Chem. Phys.*** (2024)
+- 💡 **Polaritonic Chemistry ($7.5M DOD-funded):** Computed excited-state energies, transition dipole moments, and Franck-Condon spectra for J- and H-type molecular aggregates in collaboration with experimental groups at UC San Diego and Penn State. Published in ***Nature Communications*** (2022)
+- 🔬 **Explicit Solvent QM/MM Pipelines:** Full AIMD sampling using TeraChem + AMBER (GAFF2) with electrostatic embedding, CAM-B3LYP/6-31G(d) + TDA-TDDFT, 100 uncorrelated snapshots per trajectory
+
+`QM/MM` `AIMD` `TeraChem` `AMBER` `TDDFT` `Franck-Condon` `Gaussian` `OpenMM` `Python`
+
+---
+
+### 💊 Computational Chemistry Intern · Frontier Medicines
+
+📍 South San Francisco, CA · 📅 May 2023 – August 2023 · Manager: Monika Williams
+
+Applied **hybrid QM/MM methods** to accelerate **structure-based drug discovery** pipelines for two high-value oncology targets at a leading targeted protein degradation biotech.
+
+**Key contributions:**
+
+- 🐍 **Automated Pipeline:** Python workflow for SMILES-to-desolvation energy calculations and conformational sampling for **BTK inhibitors** using OpenMM + TeraChem QM/MM interface
+- ⚖️ **Binding Free Energy:** QM/MM free energy pipelines for accurate rank-ordering of BTK inhibitors; combined with MM-PBSA for reliable binding affinity predictions
+- 🎯 **KRAS-G12C Modeling:** pKa and lipophilicity analyses for MedChem and synthetic chemistry teams — directly informing lead optimization for one of oncology's most sought-after targets
+- 🔩 **Molecular Docking:** Biased and unbiased ligand-based docking using MOE across multiple BTK inhibitor scaffolds
+
+`OpenMM` `TeraChem` `MOE` `RDKit` `QM/MM` `Python` `Free Energy` `KRAS-G12C` `BTK`
+
+---
+
+### 🔭 Research Intern · Indian Institute of Science (IISc), Bangalore
+
+📍 Bangalore, India · 📅 January 2018 – July 2018 · Advisor: Prof. Biman Bagchi
+
+Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical point-dipole approximation — targeting a fundamental limitation in how excitation energy transfer is modeled in biological imaging and solar energy systems.
+
+**Key contributions:**
+
+- 🔬 **Beyond Förster Theory:** Relaxed point-dipole and fixed orientation factor constraints for more realistic energy transfer modeling in donor-acceptor systems
+- 🌈 **Spectral Benchmarking:** TDDFT excited-state geometry optimization and absorption/fluorescence spectra for **AlexaFluor-488/594** (bioimaging) and **Triphenylamine-Rhodamine** (dye-sensitized solar cells) in DMSO and DCM
+- 📐 **DFT Functional Benchmarking:** Demonstrated basis set effects were minimal for rigid dye systems; identified B3LYP as optimal functional achieving close agreement with experimental spectra
+
+`Gaussian` `TDDFT` `B3LYP` `DFT` `Python` `Implicit Solvent` `FRET` `Excited-State`
+
+## 🌟 Featured Publications
+
+📊 [Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en) ·
+🔬 [ResearchGate Score: 70.5](https://www.researchgate.net/profile/Ajay-Khanna-2) ·
+📄 [ORCID: 0000-0002-8313-1393](https://orcid.org/0000-0002-8313-1393)
+
+---
+
+**0.** 🔄 **[Building Uncertainty-Driven Machine Learned Interatomic Potentials for Automated Non-Adiabatic Molecular Dynamics]()**
+![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=round-square)
+![Year](https://img.shields.io/badge/Year-2026-blue?style=round-square)
+
+<u>**Ajay Khanna**</u>, ..., and Sergei Tretiak
+
+> Designing uncertainty-aware MLIPs with active learning pipelines built on GNN/MPNN architectures for automated ground, adiabatic, and nonadiabatic AI-MD — enabling reliable out-of-distribution detection for multi-state molecular dynamics simulations.
+
+`MLIPs` `GNNs` `Uncertainty Quantification` `Active Learning` `Nonadiabatic MD` `HIP-NN`
+
+---
+
+**1.** **[Covalent Control of Excitonic Interactions in Perylene Diimide Trimers: A Computational Study](https://doi.org/10.1021/acs.nanolett.5c05802)**
+![Nano Lett](https://img.shields.io/badge/-Nano%20Letters-4fbdd4?style=round-square)
+![Top 10%](https://img.shields.io/badge/Top-10%25-gold?style=round-square)
+![Citations](https://img.shields.io/badge/Citations-*-brightgreen?style=round-square)
+
+<u>**Ajay Khanna**</u>, Jean-Hubert Olivier, Sebastian Fernandez-Alberti, and Sergei Tretiak,
+*Nano Letters*, **Top 10%**, 2026
+
+> Established quantitative structure-property relationships in π-stacked PDI trimers (Free, Sandwich, Zigzag configurations), demonstrating how covalent tethering strategies control electronic coupling heterogeneity — providing a design blueprint for next-generation organic electronics and photovoltaics.
+
+`Excitonic Coupling` `PDI Aggregates` `π-Stacking` `Organic Electronics` `TDDFT` `Energy Transfer`
+
+---
+
+**2.** **[Deconstructing Chirality: Probing Local and Non-local Effects in Azobenzene Derivatives with X-ray Circular Dichroism](https://doi.org/10.1021/acs.jpclett.5c02638)**
+![JPCA Letters](https://img.shields.io/badge/-J.%20Phys.%20Chem.%20Lett.-41537b?style=round-square)
+![Cover Article](https://img.shields.io/badge/Journal-Cover-purple?style=round-square)
+![Top 15%](https://img.shields.io/badge/Top-15%25-gold?style=round-square)
+![Citations](https://img.shields.io/badge/Citations-2-brightgreen?style=round-square)
+
+<u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Niri Govind, Jeremy R. Rouxel, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak,
+*Journal of Physical Chemistry Letters*, **Cover Article · Top 15%**, 2025
+
+> Developed a site-specific X-ray spectroscopy framework to decouple local vs. non-local chiroptical contributions in azobenzene derivatives — establishing a mechanistic foundation for the rational design of functional molecular machines and chiral materials.
+
+`X-ray Circular Dichroism` `Chirality` `Azobenzene` `Molecular Machines` `Chiroptical` `NEXMD`
+
+---
+
+**3.** **[Calculating Absorption and Fluorescence Spectra for Chromophores in Solution with Ensemble Franck-Condon Methods](https://doi.org/10.1063/5.0217080)**
+![J Chem Phys](https://img.shields.io/badge/-J.%20Chem.%20Phys.-B31B1B?style=round-square)
+![Citations](https://img.shields.io/badge/Citations-7-brightgreen?style=round-square)
+
+<u>**Ajay Khanna**</u>, Sapana V. Shedge, Tim J. Zuehlsdorff, and Christine M. Isborn,
+*Journal of Chemical Physics*, 2024
+
+> **First** extension of ensemble Franck-Condon (E-FC) methods to fluorescence spectra; **first direct comparison** of all three E-FC variants across NBD, Nile Red, and 7MC in explicit QM/MM solvent. Key finding: Eopt-avgFTFC achieves gold-standard accuracy at 25% of the computational cost — recommended method for production spectral simulations.
+
+`QM/MM` `Franck-Condon` `Fluorescence` `Absorption Spectroscopy` `AIMD` `Vibronic Effects` `TeraChem`
+
+---
+📚 For the complete publication list, visit
+[Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en) ·
+[ORCID](https://orcid.org/0000-0002-8313-1393) ·
+[ResearchGate](https://www.researchgate.net/profile/Ajay-Khanna-2)
 
 ## 🎓 Education
 
-| Degree | Institution | Year | Focus |
-|--------|-------------|------|-------|
-| 🔬 Ph.D. <br>Computational Chemistry | University of California, Merced<br>![UCM](https://img.shields.io/badge/-UC%20Merced-002856?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAC/SURBVHgBhVHLDcIwDH0uESdG6AhF4sgGZQVWaDsCI8AGZQVWgA0YgQNHkECiPJ9LWtGq6kOWndiO/WwrpRQFbO2Tic8ombHg1J0jwXHSZ4EDixWnbaWWBSzYqDB3YJ9jacG+EHjgTCYYghZaeXDLGRo4Q3+Yci6nt7GWQF/mhU1/sidCnlcNZEOmy/gZc1UBKW7PUKIKPZv7gSTb1Ofvz4xC2sLc2bYtpfiP+pOGVs6WdOGe99yBuhti2o2/TqB+5wUzWoQH5ZVbXwAAAABJRU5ErkJggg==) | 2018 - 2024 | AIMD, Fluorescence Spectroscopy, AIMD, Quantum Mechanics, High Throughput Screening, Machine Learning, and Resonance Energy Transfer |
-| 🔬 M.Sc.<br>Chemistry | National Institute of Technology, Rourkela<br>![NIT](https://img.shields.io/badge/-NIT%20Rourkela-00529b?style=flat-square&logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAsAAAAOCAYAAAD5YeaVAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAADASURBVHgBhVHBDYMwDLRDhU/HQOqIjMAGMEK7QekGZQNG6AawARvABmWDjtB+kOek5JE0tbCUyHf2nW0qpSSFw/n6vGNpwc3ZvwR7TwwheBVcwrWnHJBlwbZW3xJanCVZcAF3nIp8p9XDWRaQGc6sDTEm8JhTNrBkx5G6NTBm1vfRZQUuvK9aQ/IB/qrBxwqGMYQ5ecLKvZ+bwEY2Qx3R1SvYVdp/yqVUz6ZYeVdKhXwRKzkY45D/2pK0OvJfTaB+7gmZ8oIJiJEb9AAAAABJRU5ErkJggg==) | 2015 - 2017 | Advanced Experimental Chemistry, Computaitonal Chemistry, and Zintl Clusters|
-| 💻 Diploma<br> Web Design and Development | eZone Academy, New Delhi<br>![eZone](https://img.shields.io/badge/-eZone%20Academy-4CAF50?style=flat-square) | 2012-2013 | Web Development, UI/UX Design |
+| Degree | Institution | Focus |
+|--------|-------------|-------|
+| 🔬 Ph.D., Computational Chemistry | University of California, Merced ![UCM](https://img.shields.io/badge/-UC%20Merced-002856?style=flat-square) | Hybrid QM/MM · AIMD · Fluorescence Spectroscopy · Adiabatic MD · Resonance Energy Transfer |
+| ⚗️ M.Sc., Chemistry | National Institute of Technology, Rourkela ![NIT](https://img.shields.io/badge/-NIT%20Rourkela-00529b?style=flat-square) | Computational Chemistry · Zintl Clusters · Advanced Experimental Chemistry |
+| 🔭 B.Sc. (Hons.), Chemistry | University of Delhi ![Delhi](https://img.shields.io/badge/-Delhi%20University-8B0000?style=flat-square) | Physical · Organic · Inorganic Chemistry |
+| 💻 Diploma, Web Design & Development | eZone Academy, New Delhi ![eZone](https://img.shields.io/badge/-eZone%20Academy-4CAF50?style=flat-square) | Web Development · UI/UX Design |
 
-</details>
+## 🏅 Certifications
 
-## 🎓 Certifications
+| Certification | Issuing Organization | Year | Skills |
+|---------------|----------------------|------|--------|
+| 🤖 Microsoft AI & ML Engineering | ![Coursera](https://img.shields.io/badge/-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) Coursera | 2026 | AI Engineering · ML Pipelines · Azure ML · Model Deployment |
+| 🧪 Introduction to Cheminformatics & Medicinal Chemistry | ![Udemy](https://img.shields.io/badge/-Udemy-EC5252?style=flat-square&logo=udemy&logoColor=white) Udemy | 2023 | Cheminformatics · Drug Discovery · QSAR · RDKit |
+| 📊 Data Science with Python | ![Simplilearn](https://img.shields.io/badge/-Simplilearn-0073AA?style=flat-square) Simplilearn | 2022 | Python · Data Analysis · Scikit-learn · Pandas |
+| 🚀 Fundamentals of Accelerated Computing with CUDA Python | ![NVIDIA](https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white) NVIDIA | 2022 | CUDA · GPU Programming · Parallel Computing · Numba |
 
-| Certification | Issuing Organization | Year | Skills Acquired |
-|---------------|----------------------|------|-----------------|
-| 🧪 Introduction to Cheminformatics and Medicinal Chemistry | ![Udemy](https://img.shields.io/badge/-Udemy-EC5252?style=flat-square&logo=udemy&logoColor=white) Udemy | 2023 | Cheminformatics, Drug Discovery, QSAR |
-| 📊 Data Science with Python | ![Simplilearn](https://img.shields.io/badge/-Simplilearn-0073AA?style=flat-square) Simplilearn | 2022 | Python, Data Analysis, Machine Learning |
-| 🚀 Fundamentals of Accelerated Computing with CUDA Python | ![NVIDIA](https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white) NVIDIA | 2022 | CUDA, Parallel Computing, GPU Programming |
+## 🚀 Featured Projects
+
+### 📦 [`mlip_benchmark`](https://github.com/Ajaykhanna)
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+
+A modular Python library for **multi-trajectory NVE/NVT benchmarking of MLIPs against quantum chemistry references**. Designed for systematic evaluation of machine learning interatomic potentials across ground and excited states.
+
+**Key features:**
+
+- Multi-trajectory NVE/NVT ensemble comparison
+- Quantitative agreement metrics: KL divergence, Wasserstein distance
+- Publication-quality plotting pipeline
+- Modular architecture for easy extension to new MLIP frameworks
+
+`MLIPs` `HIP-NN` `HIPPYNN` `Benchmarking` `NVE/NVT` `Python` `NumPy` `Matplotlib`
+
+---
+
+### 🎙️ [MLCM-26: Machine Learning in Chemical & Materials Sciences](https://mlcm-26.github.io)
+
+![Conference](https://img.shields.io/badge/Conference-Co--Organizer-blueviolet?style=flat-square)
+![Date](https://img.shields.io/badge/May%2018--21-Santa%20Fe%2C%20NM-orange?style=flat-square)
+![Funding](https://img.shields.io/badge/Funding-$50K+-gold?style=flat-square)
+
+Co-organizing an international conference at the intersection of machine learning, chemistry, and materials science.
+
+- 40 invited speakers from academia, national labs, and industry
+- 100 participants · Intentionally small for deep scientific exchange
+- Rising Star ⭐ talks for early-career researchers
+- GPU compute awards + SCM Research Excellence Awards
+- Registration deadline: **April 17, 2026**
+
+`MLCM26` `LANL` `MLIPs` `GNNs` `Materials Science` `Computational Chemistry` `Conference`
+
+---
+
+### ⚡ [Nonadiabatic AI-MD Pipeline](https://github.com/Ajaykhanna)
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen?style=flat-square)
+
+End-to-end pipeline for **uncertainty-aware nonadiabatic molecular dynamics** using HIP-NN/HIPPYNN architectures with active learning — enabling automated multi-state excited-state simulations at a fraction of the cost of ab initio methods.
+
+**Key features:**
+
+- Trajectory surface hopping (FSSH) with phase tracking across S0–S3
+- Uncertainty quantification for out-of-distribution detection
+- Ray-based hyperparameter optimization for HIPPYNN models
+- NEXMD integration for photochemical systems
+
+`HIP-NN` `HIPPYNN` `FSSH` `NEXMD` `Ray` `CUDA` `Active Learning` `Uncertainty Quantification`
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=Ajaykhanna&style=for-the-badge&color=blue)
+[![GitHub followers](https://img.shields.io/github/followers/Ajaykhanna?style=for-the-badge&logo=github)](https://github.com/Ajaykhanna)
+
+*Last updated: April 2026*
 
 ![](https://komarev.com/ghpvc/?username=Ajaykhanna&style=for-the-badge)
