@@ -76,7 +76,6 @@ Applied **hybrid QM/MM methods** to accelerate **structure-based drug discovery*
 
 - 🐍 **Automated Pipeline:** Python workflow for SMILES-to-desolvation energy calculations and conformational sampling for **BTK inhibitors** using OpenMM + TeraChem QM/MM interface
 - ⚖️ **Binding Free Energy:** QM/MM free energy pipelines for accurate rank-ordering of BTK inhibitors; combined with MM-PBSA for reliable binding affinity predictions
-- 🎯 **KRAS-G12C Modeling:** pKa and lipophilicity analyses for MedChem and synthetic chemistry teams — directly informing lead optimization for one of oncology's most sought-after targets
 - 🔩 **Molecular Docking:** Biased and unbiased ligand-based docking using MOE across multiple BTK inhibitor scaffolds
 
 `OpenMM` `TeraChem` `MOE` `RDKit` `QM/MM` `Python` `Free Energy` `KRAS-G12C` `BTK`
