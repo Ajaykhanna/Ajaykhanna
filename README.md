@@ -220,7 +220,7 @@ Co-organizing an international conference at the intersection of machine learnin
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![CUDA](https://img.shields.io/badge/-CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
 ![SLURM](https://img.shields.io/badge/-SLURM-2C3E50?style=flat-square)
-![Status](https://img.shields.io/badge/Status-Releasing%20open%20source-orange?style=flat-square)
+![Status](https://img.shields.io/badge/Status-Releasing%20with%20publication-orange?style=flat-square)
 
 A **molecule-agnostic, SLURM-aware workflow engine** (sole-authored) that generates machine-learning interatomic potential training datasets for multistate, multitask excited-state prediction — from an unoptimized geometry all the way to assembled dataset arrays. Releasing as open source alongside an upcoming project.
 
