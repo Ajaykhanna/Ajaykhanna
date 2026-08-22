@@ -4,27 +4,27 @@
 
 ## 🌟 About Me
 
-👋 Hi, I'm **Ajay** — a Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
+📩 [Email](mailto:quantphobia@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/ajay-khanna/) | 🌐 [Portfolio](https://ajaykhanna.github.io/) | 🐦 [Twitter](https://twitter.com/Samdig) | 📄 [Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en)
+
+👋 A Postdoctoral Research Associate at **Los Alamos National Laboratory (LANL)** 🚀, working at the intersection of **machine learning interatomic potentials (MLIPs)**, **graph neural networks (GNNs)**, and **nonadiabatic molecular dynamics**.
 
 I build **AI surrogates and research-grade scientific software** that make quantum-chemistry simulations tractable at scale: replacing expensive ab initio calculations with **uncertainty-aware ML models** for ground- and excited-state dynamics, then taking those models from prototype to **reproducible, GPU-distributed production pipelines**.
 
 **What I work on:**
 
-- 🤖 **MLIPs & Active Learning** — HIP-NN / hippynn architectures with uncertainty quantification for automated nonadiabatic AI-MD (I contribute to the **hippynn** ecosystem)
-- ⚡ **Excited-State Dynamics** — Trajectory surface hopping (FSSH), multi-state PES, phase tracking for nonadiabatic coherence
-- 🔬 **Hybrid QM/MM & Spectroscopy** — Absorption and fluorescence spectroscopy in explicit environments; ensemble Franck-Condon methods (contributor to the **MolSpecPy** spectroscopy package)
-- 💊 **Drug Discovery** — Protein-ligand binding free-energy pipelines (QM/MM, MM-PBSA), BTK inhibitor modeling at Frontier Medicines
-- 📐 **Materials Discovery** — Excitonic coupling in π-stacked aggregates; energy/charge transfer via Marcus, Förster, and Redfield theories
-- 🖥️ **Scientific Software & HPC** — Research-to-production pipelines: high-throughput excited-state dataset generation across multiple quantum backends, distributed GPU training (Ray), containerization (Docker · Singularity · HPC Container Maker), and SLURM orchestration
+- 🤖 **MLIPs & Active Learning**: HIP-NN / hippynn architectures with uncertainty quantification for automated nonadiabatic AI-MD (I contribute to the **hippynn** ecosystem)
+- ⚡ **Excited-State Dynamics**: Trajectory surface hopping (FSSH), multi-state PES, phase tracking for nonadiabatic coherence
+- 🔬 **Hybrid QM/MM & Spectroscopy**: Absorption and fluorescence spectroscopy in explicit environments; ensemble Franck-Condon methods (contributor to the **MolSpecPy** spectroscopy package)
+- 💊 **Drug Discovery**: Protein-ligand binding free-energy pipelines (QM/MM, MM-PBSA), BTK inhibitor modeling at Frontier Medicines
+- 📐 **Materials Discovery**: Excitonic coupling in π-stacked aggregates; energy/charge transfer via Marcus, Förster, and Redfield theories
+- 🖥️ **Scientific Software & HPC**: Research-to-production pipelines: high-throughput excited-state dataset generation across multiple quantum backends, distributed GPU training (Ray), containerization (Docker · Singularity · HPC Container Maker), and SLURM orchestration
 
 **Stack:** HIP-NN · hippynn · PyTorch · NEXMD · CUDA · Ray · PySEQM · GPU4PySCF · Q-Chem · OpenMM · TeraChem · ORCA · AMBER · ASE · RDKit · SLURM · Docker · Singularity
-
-📩 [Email](mailto:quantphobia@gmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/ajay-khanna/) | 🌐 [Portfolio](https://ajaykhanna.github.io/) | 🐦 [Twitter](https://twitter.com/Samdig) | 📄 [Google Scholar](https://scholar.google.com/citations?user=qJM0sOIAAAAJ&hl=en)
 
 ## 🗂️ Research Repositories
 
 | 📁 Repository | 📋 What's Inside | 🔧 Key Tools & Methods |
-|---|---|---|
+| --- | --- | --- |
 | [Machine Learning Potentials](https://github.com/Ajaykhanna/Machine_Learning_with_Chemistry) 🤖 | Graph neural networks (GNNs) and MLIPs for molecular property prediction, active learning pipelines, and uncertainty quantification | HIP-NN · hippynn · PyTorch · GNNs · Active Learning · Uncertainty Quantification |
 | [Nonadiabatic Molecular Dynamics](https://github.com/Ajaykhanna/Molecular_Dynamics_101) ⚡ | Trajectory surface hopping (FSSH), multi-state excited-state dynamics, phase tracking across S0–S3 states | NEXMD · FSSH · Python · NumPy |
 | [Molecular Dynamics](https://github.com/Ajaykhanna/Molecular_Dynamics_101) 🔬 | Classical MD, ab initio MD (AIMD), and enhanced sampling methods for biomolecular and materials systems | AMBER · OpenMM · GROMACS · ASE |
@@ -39,7 +39,7 @@ I build **AI surrogates and research-grade scientific software** that make quant
 
 ### 🔬 Postdoctoral Research Associate · Los Alamos National Laboratory (LANL)
 
-📍 Los Alamos, NM · 📅 November 2024 – Present · Advisor: Prof. Sergei Tretiak
+📍 Los Alamos, NM · 📅 November 2024 – Present · Advisor: Dr. Sergei Tretiak
 
 Building next-generation **AI surrogates and machine learning interatomic potentials (MLIPs)** to overcome computational bottlenecks in **nonadiabatic molecular dynamics** — enabling energy-transfer simulations in large-scale molecular systems previously beyond the reach of quantum chemistry.
 
@@ -163,7 +163,7 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 ## 🎓 Education
 
 | Degree | Institution | Focus |
-|--------|-------------|-------|
+| -------- | ------------- | ------- |
 | 🔬 Ph.D., Computational Chemistry | University of California, Merced ![UCM](https://img.shields.io/badge/-UC%20Merced-002856?style=flat-square) | Hybrid QM/MM · AIMD · Fluorescence Spectroscopy · Excited-State Dynamics · Resonance Energy Transfer |
 | ⚗️ M.Sc., Chemistry | National Institute of Technology, Rourkela ![NIT](https://img.shields.io/badge/-NIT%20Rourkela-00529b?style=flat-square) | Computational Chemistry · Zintl Clusters · Advanced Experimental Chemistry |
 | 🔭 B.Sc. (Hons.), Chemistry | University of Delhi ![Delhi](https://img.shields.io/badge/-Delhi%20University-8B0000?style=flat-square) | Physical · Organic · Inorganic Chemistry |
@@ -171,7 +171,7 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 ## 🏅 Certifications
 
 | Certification | Issuing Organization | Year | Skills |
-|---------------|----------------------|------|--------|
+| --------------- | ---------------------- | ------ | -------- |
 | 🤖 Microsoft AI & ML Engineering | ![Coursera](https://img.shields.io/badge/-Coursera-0056D2?style=flat-square&logo=coursera&logoColor=white) Coursera | 2026 | AI Engineering · ML Pipelines · Model Deployment |
 | 🧪 Introduction to Cheminformatics & Medicinal Chemistry | ![Udemy](https://img.shields.io/badge/-Udemy-EC5252?style=flat-square&logo=udemy&logoColor=white) Udemy | 2023 | Cheminformatics · Drug Discovery · QSAR · RDKit |
 | 📊 Data Science with Python | ![Simplilearn](https://img.shields.io/badge/-Simplilearn-0073AA?style=flat-square) Simplilearn | 2022 | Python · Data Analysis · Scikit-learn · Pandas |
