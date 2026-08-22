@@ -128,7 +128,7 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 ![Top 10%](https://img.shields.io/badge/Top-10%25-gold?style=round-square)
 
 <u>**Ajay Khanna**</u>, Jean-Hubert Olivier, Sebastian Fernandez-Alberti, and Sergei Tretiak,
-*Nano Letters*, **Top 10%**, 2026
+*Nano Letters*, 2026
 
 > Established quantitative structure-property relationships in π-stacked PDI trimers (Free, Sandwich, Zigzag configurations), demonstrating how covalent tethering strategies control electronic coupling heterogeneity — a design blueprint for next-generation organic electronics and photovoltaics.
 
@@ -142,7 +142,7 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 ![Top 15%](https://img.shields.io/badge/Top-15%25-gold?style=round-square)
 
 <u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Niri Govind, Jeremy R. Rouxel, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak,
-*Journal of Physical Chemistry Letters*, **Cover Article · Top 15%**, 2025
+*Journal of Physical Chemistry Letters*, **Cover Article, 2025
 
 > Developed a site-specific X-ray spectroscopy framework to decouple local vs. non-local chiroptical contributions in azobenzene derivatives — a mechanistic foundation for the rational design of functional molecular machines and chiral materials.
 
