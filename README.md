@@ -19,7 +19,7 @@ I build **AI surrogates and research-grade scientific software** that make quant
 - 📐 **Materials Discovery**: Excitonic coupling in π-stacked aggregates; energy/charge transfer via Marcus, Förster, and Redfield theories
 - 🖥️ **Scientific Software & HPC**: Research-to-production pipelines: high-throughput excited-state dataset generation across multiple quantum backends, distributed GPU training (Ray), containerization (Docker · Singularity · HPC Container Maker), and SLURM orchestration
 
-**Stack:** HIP-NN · hippynn · PyTorch · NEXMD · CUDA · Ray · PySEQM · GPU4PySCF · Q-Chem · OpenMM · TeraChem · ORCA · AMBER · ASE · RDKit · SLURM · Docker · Singularity
+**Stack:** HIP-NN · hippynn · PyTorch · NEXMD · CUDA · Ray · Ray Tune · Ax · PySEQM · GPU4PySCF · Q-Chem · OpenMM · TeraChem · ORCA · AMBER · ASE · RDKit · SLURM · Docker · Singularity
 
 ## 🗂️ Research Repositories
 
@@ -47,11 +47,11 @@ Building next-generation **AI surrogates and machine learning interatomic potent
 
 - 🤖 **Uncertainty-Aware MLIPs:** Active learning pipelines built on **HIP-NN / hippynn / GNN architectures** for automated ground, adiabatic, and nonadiabatic AI-MD with out-of-distribution detection and **data-efficient training** that approaches ab initio accuracy from far fewer sampled configurations
 - ⚡ **Surrogate Models for Multi-State Dynamics:** ML surrogates for excited-state PES using **trajectory surface hopping (FSSH)** with rigorous phase tracking across S0–S3 states
-- 📚 **High-Throughput Dataset Generation:** Sole author of a molecule-agnostic, SLURM-aware workflow engine that builds excited-state MLIP training datasets across three interchangeable quantum backends (semiempirical AM1, DFT/TDDFT) with multi-GPU parallelism and restart-safe scheduling
+- 📚 **High-Throughput Dataset Generation:** Author of a molecule-agnostic, SLURM-aware workflow engine that builds excited-state MLIP training datasets across three interchangeable quantum backends (semiempirical AM1, DFT/TDDFT) with multi-GPU parallelism and restart-safe scheduling
 - 🖥️ **Research-to-Production Software:** Distributed GPU training with Ray, containerized environments (Docker · Singularity · HPC Container Maker), and SLURM-orchestrated campaigns across multiple HPC clusters
 - 🧪 **Excitonic Coupling in PDI Aggregates:** Quantitative structure-property relationships in **perylene diimide (PDI) trimers** — covalent tethering controls electronic coupling for organic electronics. Published in ***Nano Letters*** (Top 10%, 2026)
 - 🌀 **X-ray Circular Dichroism:** Mechanistic framework for chiroptical signal design in azobenzene derivatives. ***J. Phys. Chem. Lett.*** (Cover Article, Top 15%, 2025)
-- 🎙️ **MLCM-26:** Co-organizing [Machine Learning in Chemical & Materials Sciences 2026](https://mlcm-26.github.io) — Santa Fe, NM · May 18–21 · $50K+ raised · 40 speakers · 100 participants
+- 🎙️ **MLCM Conference:** Co-organized [MLCM-26](https://mlcm-26.github.io) — Machine Learning in Chemical & Materials Sciences (Santa Fe, NM · May 2026 · $50K+ raised · 40 speakers · 100 participants); co-organizing **MLCM-2027** (upcoming)
 
 `HIP-NN` `hippynn` `PyTorch` `NEXMD` `CUDA` `Ray` `FSSH` `GNNs` `Active Learning` `SLURM` `Docker`
 
@@ -111,13 +111,14 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 
 ---
 
-**0.** 🔄 **Building Uncertainty-Driven Machine Learned Interatomic Potentials for Automated Non-Adiabatic Molecular Dynamics**
-![Status](https://img.shields.io/badge/Status-In%20Progress-orange?style=round-square)
+**0.** **[Machine Learning for Non-Adiabatic Excited State Molecular Dynamics](https://doi.org/10.26434/chemrxiv.15012790/v1)**
+![ChemRxiv](https://img.shields.io/badge/-ChemRxiv%20Preprint-8A2BE2?style=round-square)
 ![Year](https://img.shields.io/badge/Year-2026-blue?style=round-square)
 
-<u>**Ajay Khanna**</u>, ..., and Sergei Tretiak
+<u>**Ajay Khanna**</u>, Patrick J. Lohr, Vishikh Athavale, Ilkwon Cho, Tomáš Karella, Victor M. Freixas, Sebastian Fernandez-Alberti, Niranjan Govind, Olexandr Isayev, Nicholas Lubbers, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak,
+*ChemRxiv*, 2026
 
-> Designing uncertainty-aware MLIPs with active-learning pipelines built on GNN/MPNN architectures for automated ground, adiabatic, and nonadiabatic AI-MD — enabling reliable out-of-distribution detection for multi-state molecular dynamics simulations.
+> Uncertainty-aware MLIPs with active-learning pipelines built on GNN/MPNN architectures for automated ground, adiabatic, and nonadiabatic AI-MD — enabling reliable out-of-distribution detection for multi-state molecular dynamics simulations.
 
 `MLIPs` `GNNs` `Uncertainty Quantification` `Active Learning` `Nonadiabatic MD` `HIP-NN`
 
@@ -142,7 +143,7 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 ![Top 15%](https://img.shields.io/badge/Top-15%25-gold?style=round-square)
 
 <u>**Ajay Khanna**</u>, Victor M. Freixas, Lei Xu, Niri Govind, Jeremy R. Rouxel, Marco Garavelli, Shaul Mukamel, and Sergei Tretiak,
-*Journal of Physical Chemistry Letters*, **Cover Article, 2025
+*Journal of Physical Chemistry Letters*, Cover Article, 2025
 
 > Developed a site-specific X-ray spectroscopy framework to decouple local vs. non-local chiroptical contributions in azobenzene derivatives — a mechanistic foundation for the rational design of functional molecular machines and chiral materials.
 
@@ -159,6 +160,19 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 > **First** extension of ensemble Franck-Condon (E-FC) methods to fluorescence spectra; **first direct comparison** of all three E-FC variants across NBD, Nile Red, and 7MC in explicit QM/MM solvent. Key finding: Eopt-avgFTFC achieves gold-standard accuracy at 25% of the computational cost.
 
 `QM/MM` `Franck-Condon` `Fluorescence` `Absorption Spectroscopy` `AIMD` `Vibronic Effects` `TeraChem`
+
+---
+
+**4.** **[Exciton Dynamics and Charge Diffusion in Supramolecular Porphyrin Polymers](https://doi.org/10.1021/acs.chemmater.6c02703)**
+![Chem Mater](https://img.shields.io/badge/-Chem.%20Mater.-B31B1B?style=round-square)
+![Year](https://img.shields.io/badge/Year-2026-blue?style=round-square)
+
+Tsironi, Orcutt, <u>**Ajay Khanna**</u>, Maleszka, King, Jones, Darbah, Tretiak, Grumstrup, and Olivier,
+*Chemistry of Materials*, 2026
+
+> Resolved exciton dynamics and charge diffusion in supramolecular porphyrin polymers, linking molecular architecture to energy and charge transport in these self-assembled systems.
+
+`Exciton Dynamics` `Charge Diffusion` `Porphyrin Polymers` `Energy Transfer` `Materials Discovery`
 
 ## 🎓 Education
 
@@ -177,6 +191,14 @@ Investigated **Förster Resonance Energy Transfer (FRET)** beyond the classical 
 | 📊 Data Science with Python | ![Simplilearn](https://img.shields.io/badge/-Simplilearn-0073AA?style=flat-square) Simplilearn | 2022 | Python · Data Analysis · Scikit-learn · Pandas |
 | 🚀 Fundamentals of Accelerated Computing with CUDA Python | ![NVIDIA](https://img.shields.io/badge/-NVIDIA-76B900?style=flat-square&logo=nvidia&logoColor=white) NVIDIA | 2022 | CUDA · GPU Programming · Parallel Computing · Numba |
 
+## 💰 Grants & Allocations
+
+| Award | Resource | Purpose |
+| --- | --- | --- |
+| 🖥️ **NSF ACCESS Allocation** | $10,000 · 17,000 GPU-hours + 2 TB storage · PSC Bridges-2 | Machine learning interatomic potential development |
+| 🔬 **CINT User Proposal** | LANL Chicoma cluster (Center for Integrated Nanotechnologies) | First-principles dataset development |
+| ⚡ **XSEDE/ACCESS National HPC Grant** | 8,000 GPU-hours + 3,000 CPU-hours (~$5,263) · San Diego Supercomputer Center | Scaling high-throughput computational jobs |
+
 ## 🚀 Featured Projects
 
 ### 📦 `mlip_benchmark`
@@ -191,6 +213,7 @@ A modular Python engine for **multi-trajectory NVE/NVT molecular-dynamics benchm
 
 - Multi-trajectory NVE/NVT ensemble comparison against ab initio references
 - Quantitative agreement metrics: KL divergence, Wasserstein distance
+- Validated at scale: 1,000-trajectory production campaigns per system across PSC Bridges-2 and LANL clusters; surfaced a cross-platform cuSOLVER batched-eigensolver fault that had masqueraded as a physics error
 - Publication-quality plotting pipeline
 - Modular architecture for extension to new MLIP frameworks
 
@@ -198,20 +221,40 @@ A modular Python engine for **multi-trajectory NVE/NVT molecular-dynamics benchm
 
 ---
 
-### 🎙️ [MLCM-26: Machine Learning in Chemical & Materials Sciences](https://mlcm-26.github.io)
+### 🧠 `ml_namd` — Excited-State Machine-Learned Dynamics
+
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/-PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![hippynn PR](https://img.shields.io/badge/hippynn-PR%20%23214-6e5494?style=flat-square&logo=github&logoColor=white)
+
+A 109-file package for **machine-learned nonadiabatic excited-state dynamics**, proposed for upstream integration into **hippynn** (PR #214, BSD-3-Clause).
+
+**Key features:**
+
+- Two-model design: an energy-and-force model plus a dedicated network predicting **gap-scaled nonadiabatic coupling vectors** from the frozen energy-and-force model
+- Composed into a **trajectory surface-hopping** engine that propagates excited-state dynamics with no electronic-structure calculation during propagation (100 ps microcanonical trajectories held total-energy drift below 0.5 meV)
+- **Gap-stratified** train/validation/test splits that assess accuracy in rare near-degeneracy regions
+- Active-learning data efficiency: roughly 4x fewer configurations than a pooled baseline
+
+`MLIPs` `Nonadiabatic MD` `Surface Hopping` `hippynn` `PyTorch` `Active Learning` `Uncertainty Quantification`
+
+---
+
+### 🎙️ [MLCM: Machine Learning in Chemical & Materials Sciences](https://mlcm-26.github.io)
 
 ![Conference](https://img.shields.io/badge/Conference-Co--Organizer-blueviolet?style=flat-square)
-![Date](https://img.shields.io/badge/May%2018--21-Santa%20Fe%2C%20NM-orange?style=flat-square)
+![MLCM-26](https://img.shields.io/badge/MLCM--26-Santa%20Fe%2C%20NM%20%C2%B7%20May%202026-orange?style=flat-square)
 ![Funding](https://img.shields.io/badge/Funding-$50K+-gold?style=flat-square)
 
-Co-organizing an international conference at the intersection of machine learning, chemistry, and materials science.
+Co-organized **MLCM-26** (Santa Fe, NM · May 2026), and co-organizing **MLCM-2027** (upcoming).
 
 - 40 invited speakers from academia, national labs, and industry
-- 100 participants · Intentionally small for deep scientific exchange
+- 100 participants · intentionally small for deep scientific exchange
 - Rising Star ⭐ talks for early-career researchers
 - GPU compute awards + SCM Research Excellence Awards
+- $50K+ raised in funding and sponsorship (MLCM-26)
 
-`MLCM26` `LANL` `MLIPs` `GNNs` `Materials Science` `Computational Chemistry` `Conference`
+`MLCM` `LANL` `MLIPs` `GNNs` `Materials Science` `Computational Chemistry` `Conference`
 
 ---
 
@@ -222,7 +265,7 @@ Co-organizing an international conference at the intersection of machine learnin
 ![SLURM](https://img.shields.io/badge/-SLURM-2C3E50?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-Releasing%20with%20publication-orange?style=flat-square)
 
-A **molecule-agnostic, SLURM-aware workflow engine** (sole-authored) that generates machine-learning interatomic potential training datasets for multistate, multitask excited-state prediction — from an unoptimized geometry all the way to assembled dataset arrays. Releasing as open source alongside an upcoming project.
+A **molecule-agnostic, SLURM-aware workflow engine** (author-built) that generates machine-learning interatomic potential training datasets for multistate, multitask excited-state prediction — from an unoptimized geometry all the way to assembled dataset arrays. Releasing as open source alongside an upcoming project.
 
 **Key features:**
 
@@ -233,9 +276,15 @@ A **molecule-agnostic, SLURM-aware workflow engine** (sole-authored) that genera
 
 `Python` `CUDA` `SLURM` `HPC` `PySEQM` `GPU4PySCF` `Q-Chem` `NEXMD` `DFT/TDDFT` `MLIP Datasets`
 
+## 🤝 Peer Review & Service
+
+Reviewer for ***JACS***, ***Nature Communications Chemistry***, ***Journal of Chemical Physics***, ***Nanoscale***, ***Dalton Transactions***, ***Small Structures***, and ***Advanced Theory and Simulations***.
+
+`Peer Review` `JACS` `Nature Communications Chemistry` `Journal of Chemical Physics` `Scientific Service`
+
 ---
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Ajaykhanna&style=for-the-badge&color=blue)
 [![GitHub followers](https://img.shields.io/github/followers/Ajaykhanna?style=for-the-badge&logo=github)](https://github.com/Ajaykhanna)
 
-*Last updated: August 2026*
+*Last updated: December 2026*
