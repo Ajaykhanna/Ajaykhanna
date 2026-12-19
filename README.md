@@ -183,3 +183,10 @@ Full experience and CV: [ajaykhanna.github.io](https://ajaykhanna.github.io/)
 - XSEDE/ACCESS allocation: 8,000 GPU hours at San Diego Supercomputer Center
 - Reviewer for JACS, Communications Chemistry, J. Chem. Phys., Nanoscale, Dalton Transactions, Small Structures and Advanced Theory and Simulations
 - Certifications: NVIDIA Fundamentals of Accelerated Computing with CUDA Python; Microsoft AI and ML Engineering (Coursera)
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=Ajaykhanna&style=for-the-badge&color=blue)
+[![GitHub followers](https://img.shields.io/github/followers/Ajaykhanna?style=for-the-badge&logo=github)](https://github.com/Ajaykhanna)
+
+*Last updated: December 2026*
